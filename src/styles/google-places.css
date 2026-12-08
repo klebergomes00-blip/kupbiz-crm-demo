@@ -1,0 +1,143 @@
+.gp-panel {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.gp-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.gp-heading h2,
+.gp-heading h3 {
+  margin: 0;
+}
+.gp-label {
+  color: var(--ds-accent);
+  font-size: 12px;
+}
+.gp-search {
+  border: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+}
+.gp-search label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+}
+.gp-hint {
+  font-size: 12px;
+  color: var(--ds-text-secondary);
+  line-height: 1.7;
+}
+.gp-notice {
+  padding: 14px;
+  background: #1262b218;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+}
+.gp-error {
+  color: var(--ds-danger);
+}
+.gp-results,
+.gp-details {
+  border: 1px solid var(--ds-border);
+  background: #0a1426;
+  padding: 20px;
+  border-radius: 14px;
+  display: grid;
+  gap: 16px;
+}
+.gp-results fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.gp-results legend {
+  margin-bottom: 12px;
+}
+.gp-candidate {
+  display: flex;
+  gap: 14px;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.gp-candidate:has(input:checked) {
+  border-color: var(--ds-accent);
+  background: #176bd214;
+}
+.gp-candidate input {
+  accent-color: var(--ds-accent);
+  flex-shrink: 0;
+}
+.gp-candidate > span {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.gp-candidate small,
+.gp-candidate span,
+.gp-data dd,
+.gp-panel a {
+  overflow-wrap: anywhere;
+}
+.gp-candidate small {
+  color: var(--ds-text-secondary);
+}
+.gp-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.gp-data dt {
+  color: var(--ds-text-secondary);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+.gp-data dd {
+  margin: 0;
+}
+.gp-source {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 15px 10px 5px;
+  border-top: 1px solid var(--ds-border);
+  font-size: 12px;
+  color: var(--ds-text-secondary);
+}
+.gp-logo {
+  height: 18px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.gp-panel a {
+  color: var(--ds-accent);
+  text-decoration: underline;
+}
+.gp-panel input:focus-visible,
+.gp-panel a:focus-visible {
+  outline: 2px solid var(--ds-accent);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .gp-search,
+  .gp-data {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gp-results,
+  .gp-details {
+    padding: 14px;
+  }
+}

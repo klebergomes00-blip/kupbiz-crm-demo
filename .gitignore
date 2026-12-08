@@ -1,0 +1,140 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# Database exports and backups (keep versioned SQL migrations and review scripts)
+backups/
+dumps/
+*.dump
+*.dump.*
+*.pgdump
+*.backup
+*.bak
+*.sql.gz
+*.sql.zip
+*.sql.bz2
+*.sql.xz
+*.sql.zst
+dump.sql
+dump-*.sql
+dump_*.sql
+*-dump.sql
+*_dump.sql
+backup.sql
+backup-*.sql
+backup_*.sql
+*-backup.sql
+*_backup.sql
+database.sql
+db.sql
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Private keys and certificate stores
+*.key
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+# Local Windows DPAPI vaults must never be versioned.
+*.dpapi
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+.ssh/
+
+# Sensitive JSON filenames only: do not blanket-ignore project JSON files.
+# Gitignore cannot detect secrets stored under arbitrary filenames.
+credentials.json
+credentials-*.json
+credentials_*.json
+credentials.*.json
+*-credentials.json
+*_credentials.json
+secrets.json
+secrets-*.json
+secrets_*.json
+secrets.*.json
+*-secrets.json
+*_secrets.json
+service-account*.json
+service_account*.json
+*serviceAccount*.json
+
+# Local authentication/session exports; keep source code and auth tests tracked
+.auth/
+.sessions/
+*.session
+*.session.json
+session.json
+sessions.json
+session-*.json
+session_*.json
+session.*.json
+auth.json
+auth-state*.json
+authState*.json
+storage-state*.json
+storageState*.json
+storage_state*.json
+token.json
+tokens.json
+tokens.*.json
+cookies.json
+cookies-*.json
+cookies_*.json
+cookies*.txt
+/supabase/.temp/
+
+# npm configuration may contain registry authentication tokens
+.npmrc
+.npmrc.*
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+!.env.example
